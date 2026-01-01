@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <path d="M50 10 Q 30 30, 25 50 Q 20 70, 35 85 Q 45 92, 50 95 Q 55 92, 65 85 Q 80 70, 75 50 Q 70 30, 50 10 Z" 
+        fill="#3a6b1f" 
+        stroke="#2d5016" 
+        stroke-width="1"/>
+  <path d="M50 20 Q 50 40, 48 60" 
+        stroke="#2d5016" 
+        stroke-width="1" 
+        fill="none" 
+        opacity="0.5"/>
+  <path d="M50 35 Q 40 40, 35 45" 
+        stroke="#2d5016" 
+        stroke-width="0.8" 
+        fill="none" 
+        opacity="0.3"/>
+  <path d="M50 35 Q 60 40, 65 45" 
+        stroke="#2d5016" 
+        stroke-width="0.8" 
+        fill="none" 
+        opacity="0.3"/>
+</svg>
